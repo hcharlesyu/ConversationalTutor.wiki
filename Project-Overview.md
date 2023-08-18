@@ -32,6 +32,8 @@ Bring yourself:
 
 #### Chat UI
 
+#### Language Model
+
 #### DB
 ##### Simple: Blob DB
 ##### Fancy: Graph DB
