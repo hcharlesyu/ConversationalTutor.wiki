@@ -6,6 +6,8 @@
 
 ## Educational Technology
 
+# Positioning Statement
+
 # Value Proposition
 
 ## Baseline
@@ -14,7 +16,6 @@
 
 ## Conversational Tutor
 
-# Position Statement
 
 # Implementation
 See Design page in Wiki section.
