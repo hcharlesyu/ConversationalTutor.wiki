@@ -1,53 +1,52 @@
-# Conversational Tutor
-As the pursuit of learning may as well be as old as civilization itself, so the pursuit of computers as instruments of knowledge transmission is perhaps as old as computers are. While networked computers have furnished a flourishing of learning opportunities, still there remains in this author's humble opinion the elusive holy grail of a computer based Conversational Tutor.
+# Real World Problem
 
-Distinct from the availability of large corpuses of text, lectures delivered from a pulpit, interactive quizzes that can cycle around a circular drain, and indexed micro-lectures that can address specific concepts still however in a fixed, hard-coded, and in a rigid fashion, a Conversational Tutor offers the promise of resolving the ubiquitous Learner hurdle of confusion, which requires the Tutor to first diagnose the error in the Learner's Model of Knowledge, then working to repair that error with the correct, connected Model of Knowledge.
+## Learning & Education
 
-Although useful, tutoring is only available to the most privileged students who may fortunately afford them. Then, this cost differential alone serves as sufficient motivation for the exploration of a computer-based Conversational Tutor, leaving the substantiation of the value of tutoring for another day.
+## Tutoring
 
-## Real World Problem
+## Educational Technology
 
-## Value Proposition
+# Value Proposition
 
-### Baseline
+## Baseline
 
-### Oracle
+## Oracle
 
-### Conversational Tutor
+## Conversational Tutor
 
-## Position Statement
+# Position Statement
 
-## Implementation
+# Implementation
 See Design page in Wiki section.
 
-## Integration
+# Integration
 
-### Systems Overview
+## Systems Overview
 
-#### Component Diagram
+### Component Diagram
 
-#### Sequence Diagram
+### Sequence Diagram
 
-#### Key APIs
+### Key APIs
 
 also see: Request response details
 
-### Suggested Components
+## Suggested Components
 Bring yourself:
 
-#### Chat UI
+### Chat UI
 
-#### Language Model
+### Language Model
 
-#### DB
-##### Simple: Blob DB
-##### Fancy: Graph DB
+### DB
+#### Simple: Blob DB
+#### Fancy: Graph DB
 
-#### Bonus: Voice Integration
+### Bonus: Voice Integration
 
-### Scalable Activities
+## Scalable Activities
 Subject Matter Experts / Content Creators / Instructional Designers
 
-#### Instructional Materials
+### Instructional Materials
 
-#### Dialogue Design
+### Dialogue Design
