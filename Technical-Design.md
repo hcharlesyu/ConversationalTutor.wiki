@@ -37,14 +37,14 @@ Overall, we want to measure lowered Learner cognitive burden, efficient, precise
 ### Diagnosis 
 1. Number of conversational turns required to arrive at a diagnosis.
 2. Learner's subjective rating of self-perceived effort required to arrive at a diagnosis.
-3. Accuracy of diagnosis of learner's model of knowledge ($nodes correctly diagnosed / total nodes$).
+3. Accuracy of diagnosis of learner's model of knowledge (`nodes correctly diagnosed / total nodes`).
 4. Precision of diagnosis of learner's model of knowledge (minimize distance from conceptual leaf node).
 ### Conversational Plan 
-1. A. Effectiveness of conversational plan in addressing learner issues ($# issues remaining / # issues identified$).
-1. B. Effectiveness of conversational plan in addressing learner issues ($# issues remaining / # issues reported$).
+1. A. Effectiveness of conversational plan in addressing learner issues (`# issues remaining / # issues identified`).
+1. B. Effectiveness of conversational plan in addressing learner issues (`# issues remaining / # issues reported`).
 ### Delivery 
-1. Smoothness (minimize $# user interruptions$, $# user abandonments$).
-2. Efficiency (minimize time taken to deliver, $# turns taken$ to deliver).
+1. Smoothness (minimize `# user interruptions`, `# user abandonments`).
+2. Efficiency (minimize `time taken` to deliver, `# turns taken` to deliver).
 
 # 3. Recommended Approach
 We develop a tree-based framework of knowledge where knowledge trees may be created and curated by subject matter experts and navigated by an algorithm during Learner chat to construct Conversation Plans, which may be executed against a chat system and a large language model (LLM) which generates the natural language responses which may help a Learner fill in knowledge gaps and clear up any confusion.
