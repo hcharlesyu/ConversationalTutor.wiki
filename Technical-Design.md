@@ -1,10 +1,6 @@
 # 1. Overview
-## Motivation
-As the pursuit of learning may as well be as old as civilization itself, so the pursuit of computers as instruments of knowledge transmission is perhaps as old as computers are. While networked computers have furnished a flourishing of learning opportunities, still there remains in this author's humble opinion the elusive holy grail of a computer based Conversational Tutor.
-
-Distinct from the availability of large corpuses of text, lectures delivered from a pulpit, interactive quizzes that can cycle around a circular drain, and indexed micro-lectures that can address specific concepts still however in a fixed, hard-coded, and in a rigid fashion, a Conversational Tutor offers the promise of resolving the ubiquitous Learner hurdle of confusion, which requires the Tutor to first diagnose the error in the Learner's Model of Knowledge, then working to repair that error with the correct, connected Model of Knowledge.
-
-Although useful, tutoring is only available to the most privileged students who may fortunately afford them. Then, this cost differential alone serves as sufficient motivation for the exploration of a computer-based Conversational Tutor, leaving the substantiation of the value of tutoring for another day.
+## Background
+We disregard all past work in this area not out of a lack of respect, but out of cognition that much has changed as of late with regards to the capabilities afforded by large language models. As a result, wide ranges of technical problems are instantly vanished, leaving us with the renewed attention to dedicate to the remaining problems in building a Conversational Tutor, which we do in this design.
 
 ## Scope
 We set scopes to protect ourselves from the pitfalls of boiling the ocean, as others before us have done. We do not linger on analyzing their successes - or myriad mistakes - but focus on our own action.
@@ -17,6 +13,9 @@ We do not propose to develop a universal knowledge repository, an aide to resear
 
 ### Mechanism of Learning
 We do not propose to develop a dynamic, multimedia, multimodal vehicle of learning, but to limit ourselves to the most simple scope of learning through dialogue, not unlike in the Socratic method but obviously with simplifications for practical considerations. While multifarious means exist to enrich the learning environment for the Learner which may measurably improve learning outcomes, we ignore them all here to focus on the singular concentration that remains interesting.
+
+### General Intelligence
+We do not propose to develop any generalizable intelligence or anything intelligent of any sort. We propose in fact to do the opposite, which is to rely on manually curated, hard coded data files for information about the world. We propose to create software that serves a single purpose, which is to aid learners in their learning journey.
 
 And yet, we should aim to develop something of value to Learners and therefore to Educators the world over.
 
