@@ -49,12 +49,13 @@ Overall, we want to measure lowered Learner cognitive burden, efficient, precise
 # 3. Recommended Approach
 We develop a tree-based framework of knowledge where knowledge trees may be created and curated by subject matter experts and navigated by an algorithm during Learner chat to construct Conversation Plans, which may be executed against a chat system and a large language model (LLM) which generates the natural language responses which may help a Learner fill in knowledge gaps and clear up any confusion.
 
-## Use Cases
+## Flow
 1. Quiz to Determine Learner State
 2. Develop Conversation Plan Based on Learner State
 3. Administer Tutoring Conversation
 4. Dynamically Quiz Learner, Verify Understanding, Adapt
-System Overview
+
+### System Overview
 Cool diagram
 
 ## Model
@@ -67,6 +68,7 @@ Manual MD DB
 ## Algorithms
 ### Conversation Planner
 UCS or Factor Graph
+Goal seeking
 
 ### Command Composer
 Simple compose Grammar tree templates... overkill or necessary?
@@ -76,12 +78,15 @@ Cmd line if PS not to horrible
 
 ## Conversation/Thought Navigator
 ### Intent Parsing
-Technical Risk This is not immediately clear... how to solve... could move this to "out of scope" this could be viewed as an inherent limitation of this approach vs LLM, which you can just say autopilot
+Assume education intent
+Limit interaction to question-answer to begin with
+Later on can map ConfusionIntent or similar to a word2vec-based or perhaps token-space distance graph.
+Our formal task is not to actually carry out a fully fledged conversation, but rather
+To complete the tutoring task in a conversational manner
+One which maximizes the learning outcomes of a learner.
 
 # 4. Alternate Approaches
 ## 1. Fine Tune a LLM
-Nah
-
 Even with rewards modeling, it implies a lot that you are somehow storing in the model. It just seems like a stretch that you can do that - implicitly dynamically modeling Learner state, as the Learner is learning, and then inferring across knowledge domain boundaries.
 
 ## 2. Hire a human tutor
