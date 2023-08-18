@@ -17,7 +17,7 @@ We do not propose to develop a dynamic, multimedia, multimodal vehicle of learni
 ### General Intelligence
 We do not propose to develop any generalizable intelligence or anything intelligent of any sort. We propose in fact to do the opposite, which is to rely on manually curated, hard coded data files for information about the world. We propose to create software that serves a single purpose, which is to aid learners in their learning journey.
 
-And yet, we should aim to develop something of value to Learners and therefore to Educators the world over.
+And yet, we should aim to develop something of value to learners and therefore to educators the world over.
 
 > Therefore, let us be concrete in this abstraction, practical in our theorycraft, and finally useful in our purpose.
 
@@ -25,9 +25,9 @@ And yet, we should aim to develop something of value to Learners and therefore t
 We want to develop a Conversational Tutor which can:
 
 * Diagnose the Learner's Model of Knowledge, identifying
-* * What the Learner knows that is correct,
-* * What the Learner knows that is incorrect, and
-* * What the Learner does not know, and then
+  * What the Learner knows that is correct,
+  * What the Learner knows that is incorrect, and
+  * What the Learner does not know, and then
 * Develop a conversation plan to address the Learner's knowledge gaps (missing) or points of confusion (erroneous).
 * Deliver the conversation plan in a natural language conversational fashion and adapt dynamically to Learner feedback, to ensure that the Learner is enabled in achieving the desired Learning Outcomes.
 
@@ -35,11 +35,16 @@ We want to develop a Conversational Tutor which can:
 Overall, we want to measure lowered Learner cognitive burden, efficient, precise, and tailored delivery of value, and dynamic resilience to handle many though likely not all Learner prompts and situations.
 
 ### Diagnosis 
-1.
+1. Number of conversational turns required to arrive at a diagnosis.
+2. Learner's subjective rating of self-perceived effort required to arrive at a diagnosis.
+3. Accuracy of diagnosis of learner's model of knowledge ($nodes correctly diagnosed / total nodes$).
+4. Precision of diagnosis of learner's model of knowledge (minimize distance from conceptual leaf node).
 ### Conversational Plan 
-1.
+1. A. Effectiveness of conversational plan in addressing learner issues ($# issues remaining / # issues identified$).
+1. B. Effectiveness of conversational plan in addressing learner issues ($# issues remaining / # issues reported$).
 ### Delivery 
-1.
+1. Smoothness (minimize $# user interruptions$, $# user abandonments$).
+2. Efficiency (minimize time taken to deliver, $# turns taken$ to deliver).
 
 # 3. Recommended Approach
 We develop a tree-based framework of knowledge where knowledge trees may be created and curated by subject matter experts and navigated by an algorithm during Learner chat to construct Conversation Plans, which may be executed against a chat system and a large language model (LLM) which generates the natural language responses which may help a Learner fill in knowledge gaps and clear up any confusion.
