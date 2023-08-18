@@ -31,6 +31,13 @@ We want to develop a Conversational Tutor which can:
 * Develop a conversation plan to address the Learner's knowledge gaps (missing) or points of confusion (erroneous).
 * Deliver the conversation plan in a natural language conversational fashion and adapt dynamically to Learner feedback, to ensure that the Learner is enabled in achieving the desired Learning Outcomes.
 
+## Model 
+Model of Knowledge
+### As exists in textbooks or language models
+### As exists in learners' minds
+### Knowledge Delta
+2 types of issues: confusion | gap
+
 ## Metrics
 Overall, we want to measure lowered Learner cognitive burden, efficient, precise, and tailored delivery of value, and dynamic resilience to handle many though likely not all Learner prompts and situations.
 
