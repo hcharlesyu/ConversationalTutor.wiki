@@ -20,26 +20,28 @@ We do not propose to develop a dynamic, multimedia, multimodal vehicle of learni
 
 And yet, we should aim to develop something of value to Learners and therefore to Educators the world over.
 
-Therefore, let us be concrete in this abstraction, practical in our theorycraft, and finally useful in our purpose.
+> Therefore, let us be concrete in this abstraction, practical in our theorycraft, and finally useful in our purpose.
 
 # 2. Problem Statement
 We want to develop a Conversational Tutor which can:
 
-Diagnose the Learner's Model of Knowledge, identifying
-What the Learner knows that is correct,
-What the Learner knows that is incorrect, and
-What the Learner does not know, and then
-Develop a conversation plan to address the Learner's knowledge gaps (missing) or points of confusion (erroneous).
-Deliver the conversation plan in a natural language conversational fashion and adapt dynamically to Learner feedback, to ensure that the Learner is enabled in achieving the desired Learning Outcomes.
-Metrics
+* Diagnose the Learner's Model of Knowledge, identifying
+* * What the Learner knows that is correct,
+* * What the Learner knows that is incorrect, and
+* * What the Learner does not know, and then
+* Develop a conversation plan to address the Learner's knowledge gaps (missing) or points of confusion (erroneous).
+* Deliver the conversation plan in a natural language conversational fashion and adapt dynamically to Learner feedback, to ensure that the Learner is enabled in achieving the desired Learning Outcomes.
+
+## Metrics
 Overall, we want to measure lowered Learner cognitive burden, efficient, precise, and tailored delivery of value, and dynamic resilience to handle many though likely not all Learner prompts and situations.
 
-## Diagnosis 
+### Diagnosis 
 1.
-## Conversational Plan 
+### Conversational Plan 
 1.
-## Delivery 
+### Delivery 
 1.
+
 # 3. Recommended Approach
 We develop a tree-based framework of knowledge where knowledge trees may be created and curated by subject matter experts and navigated by an algorithm during Learner chat to construct Conversation Plans, which may be executed against a chat system and a large language model (LLM) which generates the natural language responses which may help a Learner fill in knowledge gaps and clear up any confusion.
 
